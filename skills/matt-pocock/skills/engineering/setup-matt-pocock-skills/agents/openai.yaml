@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup Matt Pocock Skills"
+  short_description: "Configure the tracker and shared issue types"
+policy:
+  allow_implicit_invocation: false

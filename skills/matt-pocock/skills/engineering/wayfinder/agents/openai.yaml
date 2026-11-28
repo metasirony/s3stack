@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wayfinder"
+  short_description: "Map decisions, implementation, and bug fixes"
+policy:
+  allow_implicit_invocation: false

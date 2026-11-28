@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Me"
+  short_description: "Resolve the decisions needed for a task"
+policy:
+  allow_implicit_invocation: true
