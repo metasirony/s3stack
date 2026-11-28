@@ -70,8 +70,6 @@ Follow the current harness's invocation rules, including explicit-only skills.
 
 - **[maid](../../../../mine/maid/SKILL.md)**: Inspect a finished T3 chat or the current project's worker chats, compare branches and worktrees with GitHub, and propose safe cleanup. Delete only the listed targets after the user's approval.
 
-- **[fleet-update](../../../../mine/fleet-update/SKILL.md)**: Deliver one committed Fleet version to registered machines, apply shared skill/instruction links, and verify revision, source digest, and installed harnesses.
-
 ## Improve architecture and the working process
 
 - **[improve-codebase-architecture](../improve-codebase-architecture/SKILL.md)**: Survey architectural friction and present deepening candidates as a visual report. Discuss the candidate the user selects.
