@@ -1,6 +1,6 @@
 # S3-stack
 
-Личный набор из 38 скиллов для работы с агентами в T3 Code.
+Личный набор из 40 скиллов для работы с агентами в T3 Code.
 Собран из Matt Pocock, tstack, pstack и собственных скиллов.
 
 ## Состав
@@ -10,7 +10,7 @@
 | [matt-pocock](skills/matt-pocock/) | Планирование, исследования, архитектура, обучение и работа с текстом | 16 |
 | [tstack](skills/tstack/) | Реализация, ревью и работа с pull requests | 9 |
 | [pstack](skills/pstack/) | Понимание задачи, восстановление контекста, объяснения и редактирование | 8 |
-| [mine](skills/mine/) | meta-orchestrator, bot-create, finish-grilling и maid | 4 |
+| [mine](skills/mine/) | meta-orchestrator, bot-create, finish-grilling, maid, sis и anime-sis | 6 |
 | [taste](skills/design/taste/) | Дизайн сайтов, приложений и рабочих интерфейсов | 1 |
 
 [Ask Me](skills/matt-pocock/skills/engineering/ask-me/SKILL.md) помогает выбрать
@@ -46,3 +46,7 @@ Meta-orchestrator распределяет работу между отдель�
 Recall восстанавливает общую картину работы по чатам, issues и состоянию проекта.
 Ketchup объясняет последние изменения в текущем чате и показывает, какие решения
 ждут пользователя.
+
+Sis объясняет предыдущий ответ в стиле любящей старшей сестры. Anime-sis добавляет
+игривый характер аниме-сестрёнки и отсылки к гик-культуре. Оба скилла подключаются
+только по явному запросу пользователя.

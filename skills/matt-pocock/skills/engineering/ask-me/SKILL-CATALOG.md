@@ -91,3 +91,7 @@ Follow the current harness's invocation rules, including explicit-only skills.
 - **[unslop](../../../../pstack/unslop/SKILL.md)**: Edit text for AI writing patterns while preserving meaning and the intended tone.
 
 - **[bro](../../../../pstack/bro/SKILL.md)**: Restate the last message simply and concisely, in plain human language without jargon.
+
+- **[sis](../../../../mine/sis/SKILL.md)**: On explicit user request, explain the previous answer as a loving older sister helping her younger brother understand a complex topic.
+
+- **[anime-sis](../../../../mine/anime-sis/SKILL.md)**: On explicit user request, explain the previous answer as a playful anime sister with geek-culture references, and keep that style until the user asks otherwise.
