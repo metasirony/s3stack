@@ -1,0 +1,8 @@
+{
+  "zaebal": {
+    "repository": "https://github.com/howdeploy/Z.A.E.B.A.L",
+    "commit": "84f0cb26ffac63cea54cc5693a8fe7c3068eac60",
+    "path": "skills/zaebal",
+    "runtime": "Install the matching full upstream repository separately for automatic hooks."
+  }
+}

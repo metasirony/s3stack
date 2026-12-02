@@ -48,6 +48,8 @@ Follow the current harness's invocation rules, including explicit-only skills.
 
 - **[diagnosing-bugs](../diagnosing-bugs/SKILL.md)**: Investigate a hard bug or performance regression with a tight reproducible signal, test hypotheses, fix the cause, and verify the original scenario.
 
+- **[zaebal](../../../../kisa-stack/zaebal/SKILL.md)**: Audit repeated agent failures against the original request, session history, and repository evidence. Route installation, settings, and explicit audit requests separately; a name mention alone starts no audit. Automatic triggers require hook setup; a swarm review requires explicit launch consent.
+
 - **[full-stop](../../../../tstack/skills/full-stop/SKILL.md)**: Complete implementation through a verified open PR ready for the user to merge.
 
 - **[full-send](../../../../tstack/skills/full-send/SKILL.md)**: Complete the delivery cycle through merge when the user explicitly requests this execution mode.
